@@ -1,0 +1,53 @@
+{
+  "expo": {
+    "name": "VistaSnap",
+    "slug": "vistasnap-real-estate",
+    "version": "1.0.0",
+    "orientation": "default",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "backgroundColor": "#FFFFFF",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.vistasnap.realestate",
+      "infoPlist": {
+        "NSCameraUsageDescription": "VistaSnap uses your camera to capture wide-angle HDR real estate photographs.",
+        "NSPhotoLibraryUsageDescription": "VistaSnap accesses your photo library to import and enhance property photos.",
+        "NSPhotoLibraryAddUsageDescription": "VistaSnap saves unlocked high-resolution real estate photos to your photo library.",
+        "NSMotionUsageDescription": "VistaSnap uses device motion sensors for the live horizon and vertical architectural level."
+      }
+    },
+    "android": {
+      "package": "com.vistasnap.realestate",
+      "adaptiveIcon": {
+        "backgroundColor": "#0EA5E9"
+      },
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_MEDIA_IMAGES",
+        "android.permission.WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow VistaSnap to capture HDR real estate photos."
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Allow VistaSnap to import property photos.",
+          "savePhotosPermission": "Allow VistaSnap to save high-resolution listing photos."
+        }
+      ]
+    ]
+  }
+}
