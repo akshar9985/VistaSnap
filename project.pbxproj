@@ -1,0 +1,645 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		DBF16465164298129E93FB73 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = F004E78AF883087095832258 /* AppState.swift */; };
+		EE5DC0E748BAFABE1BBEED47 /* EstateLensProApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 840692B9C02485EFC01A7BDD /* EstateLensProApp.swift */; };
+		D7A2CC2134146BBF905CD8FA /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5594AACE1FFB7CA3E07ED4AD /* RootTabView.swift */; };
+		DAF9B26758214851AB7B4AE3 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D0A1DC263AE37C64F911FF0 /* Theme.swift */; };
+		6237AF1894DD895110E31851 /* CameraModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDA440AC1091F8FFC686DF5A /* CameraModels.swift */; };
+		5C7CFD9DA228CB3034CE8A2E /* EditModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48AC42C702DB399A8A3F4041 /* EditModels.swift */; };
+		7F7962407A327A6E22607704 /* ExportModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9948EB495F6158F660B58D9 /* ExportModels.swift */; };
+		7DBEC815C50A1D3272794977 /* PropertyModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FE19C47BA2A5B7242A1381A /* PropertyModels.swift */; };
+		558F53EB1CAFA530D95D3118 /* SettingsModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = B58AAB2826CA10E28D2090F9 /* SettingsModels.swift */; };
+		41BD30F89C4685AEA21EC6FE /* AdvancedAIToolsService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7503A49F5C873F2BF37DD34E /* AdvancedAIToolsService.swift */; };
+		F1B5283C51E399F9C3C394E7 /* AIEnhancementEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 957995CA23CD3769B6592B0A /* AIEnhancementEngine.swift */; };
+		52E39DDE59F2624C81E01D3F /* AIPhotographyAssistant.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B4D2CDF8AADDACC5AD256D3 /* AIPhotographyAssistant.swift */; };
+		00C89AAF6D69E7C80E28CE30 /* BatchProcessingManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24EC8C51E41289A93C51A22B /* BatchProcessingManager.swift */; };
+		7DC8526B94B6941C9B0F2AA8 /* CameraSessionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C8888B11BED26C3C82240A7 /* CameraSessionManager.swift */; };
+		30834E853ECB4EDC25E3B535 /* HardwareDiscoveryService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9218A9EBBAFC2A04ABC124FE /* HardwareDiscoveryService.swift */; };
+		B882B046203A7495ADC24C50 /* LiveMetalOverlayRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1424FA45F62D113BB9E48E7 /* LiveMetalOverlayRenderer.swift */; };
+		84DD63AA56B1C5C60BC1CA3B /* MotionAlignmentService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3666652BB5DCA82A2AA146CB /* MotionAlignmentService.swift */; };
+		3CBAD2708CBB918545604E13 /* ExportManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC6286F90489D2A25F55712F /* ExportManager.swift */; };
+		D788637B4E77051B336F03F6 /* PerspectiveCorrectionEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73E8DFD42DC2D06205B549D7 /* PerspectiveCorrectionEngine.swift */; };
+		9CCE22431227C2C3305B8938 /* HDRPipelineEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = E38FAF598CD224366C7188F5 /* HDRPipelineEngine.swift */; };
+		AFA5E1121075DEB1C9F155E7 /* WindowPullEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9172D7E5D114687337335515 /* WindowPullEngine.swift */; };
+		FF52282B4805125E6E5DBEC8 /* ColorConsistencyEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41A406DCC60EE85398FA750A /* ColorConsistencyEngine.swift */; };
+		A12C7DD3AE0DEFD73BAB2036 /* ImageProcessingPipeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = 659ADD1374D4CF57057F2733 /* ImageProcessingPipeline.swift */; };
+		EB7CB5AC3BF95F922351BA3F /* SystemServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79A8268EB114EEC49F614842 /* SystemServices.swift */; };
+		563E742DBF0331B802B2F2F4 /* AIToolsWorkspaceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3171A03F41985BCB307D30B0 /* AIToolsWorkspaceView.swift */; };
+		77893B666E079297FBCB063E /* BatchAndExportViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16FF32A0B908ACF93DDF6FFD /* BatchAndExportViews.swift */; };
+		9AFE8D464E91037511707207 /* CameraOverlays.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0FE472F478871E95B7774A /* CameraOverlays.swift */; };
+		BB33FCD2F3A71BD56097192E /* CameraPreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DBB390B41CAC165DFC50875 /* CameraPreviewView.swift */; };
+		C78712BA069381F167697B4C /* CameraWorkspaceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58AD760900C00BBF4F92B24F /* CameraWorkspaceView.swift */; };
+		9F5F8BEFD76B6E6107410EE7 /* EditingStudioView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 477A341E69C0BE2458EAC303 /* EditingStudioView.swift */; };
+		E420DE93F52D229833753D7D /* PropertiesDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1FA1BE98ABC306445283752 /* PropertiesDashboardView.swift */; };
+		E3A479D5FBE04FC1A91F215C /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B514659BDE190D5E8A55FD62 /* SettingsView.swift */; };
+		620D7A2C71B6591E5D4FAB84 /* RealEstateShaders.metal in Sources */ = {isa = PBXBuildFile; fileRef = C0DC1FA3C3F8117C776C4849 /* RealEstateShaders.metal */; };
+		1AEE8EA391073735E5F40163 /* EstateLensProTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8DA6A60020738488F1BB0D7 /* EstateLensProTests.swift */; };
+		AFD7F2A035601AA654C2E936 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3FA632ECEC21049B8A06D1B5 /* Assets.xcassets */; };
+		1B1D0FD7A401A8663AD2DABD /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = F9A879D0859AC59A480B3D8B /* PrivacyInfo.xcprivacy */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		42F458761B17838832B08A39 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2DE11F20385E6D0184E813E5 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2FB2A03EAA88FB09D58022C5;
+			remoteInfo = EstateLensPro;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		89FC9B7B4B9164066BEBFF79 /* EstateLensPro.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = EstateLensPro.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A3D632423BE9651CE244A8A5 /* EstateLensProTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = EstateLensProTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F004E78AF883087095832258 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AppState.swift"; path = "EstateLensPro/App/AppState.swift"; sourceTree = SOURCE_ROOT; };
+		840692B9C02485EFC01A7BDD /* EstateLensProApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "EstateLensProApp.swift"; path = "EstateLensPro/App/EstateLensProApp.swift"; sourceTree = SOURCE_ROOT; };
+		5594AACE1FFB7CA3E07ED4AD /* RootTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "RootTabView.swift"; path = "EstateLensPro/App/RootTabView.swift"; sourceTree = SOURCE_ROOT; };
+		8D0A1DC263AE37C64F911FF0 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "Theme.swift"; path = "EstateLensPro/DesignSystem/Theme.swift"; sourceTree = SOURCE_ROOT; };
+		FDA440AC1091F8FFC686DF5A /* CameraModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "CameraModels.swift"; path = "EstateLensPro/Models/CameraModels.swift"; sourceTree = SOURCE_ROOT; };
+		48AC42C702DB399A8A3F4041 /* EditModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "EditModels.swift"; path = "EstateLensPro/Models/EditModels.swift"; sourceTree = SOURCE_ROOT; };
+		A9948EB495F6158F660B58D9 /* ExportModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ExportModels.swift"; path = "EstateLensPro/Models/ExportModels.swift"; sourceTree = SOURCE_ROOT; };
+		8FE19C47BA2A5B7242A1381A /* PropertyModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "PropertyModels.swift"; path = "EstateLensPro/Models/PropertyModels.swift"; sourceTree = SOURCE_ROOT; };
+		B58AAB2826CA10E28D2090F9 /* SettingsModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SettingsModels.swift"; path = "EstateLensPro/Models/SettingsModels.swift"; sourceTree = SOURCE_ROOT; };
+		7503A49F5C873F2BF37DD34E /* AdvancedAIToolsService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AdvancedAIToolsService.swift"; path = "EstateLensPro/Services/AI/AdvancedAIToolsService.swift"; sourceTree = SOURCE_ROOT; };
+		957995CA23CD3769B6592B0A /* AIEnhancementEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AIEnhancementEngine.swift"; path = "EstateLensPro/Services/AI/AIEnhancementEngine.swift"; sourceTree = SOURCE_ROOT; };
+		4B4D2CDF8AADDACC5AD256D3 /* AIPhotographyAssistant.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AIPhotographyAssistant.swift"; path = "EstateLensPro/Services/AI/AIPhotographyAssistant.swift"; sourceTree = SOURCE_ROOT; };
+		24EC8C51E41289A93C51A22B /* BatchProcessingManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "BatchProcessingManager.swift"; path = "EstateLensPro/Services/Batch/BatchProcessingManager.swift"; sourceTree = SOURCE_ROOT; };
+		5C8888B11BED26C3C82240A7 /* CameraSessionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "CameraSessionManager.swift"; path = "EstateLensPro/Services/Camera/CameraSessionManager.swift"; sourceTree = SOURCE_ROOT; };
+		9218A9EBBAFC2A04ABC124FE /* HardwareDiscoveryService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "HardwareDiscoveryService.swift"; path = "EstateLensPro/Services/Camera/HardwareDiscoveryService.swift"; sourceTree = SOURCE_ROOT; };
+		C1424FA45F62D113BB9E48E7 /* LiveMetalOverlayRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "LiveMetalOverlayRenderer.swift"; path = "EstateLensPro/Services/Camera/LiveMetalOverlayRenderer.swift"; sourceTree = SOURCE_ROOT; };
+		3666652BB5DCA82A2AA146CB /* MotionAlignmentService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "MotionAlignmentService.swift"; path = "EstateLensPro/Services/Camera/MotionAlignmentService.swift"; sourceTree = SOURCE_ROOT; };
+		FC6286F90489D2A25F55712F /* ExportManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ExportManager.swift"; path = "EstateLensPro/Services/Export/ExportManager.swift"; sourceTree = SOURCE_ROOT; };
+		73E8DFD42DC2D06205B549D7 /* PerspectiveCorrectionEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "PerspectiveCorrectionEngine.swift"; path = "EstateLensPro/Services/Geometry/PerspectiveCorrectionEngine.swift"; sourceTree = SOURCE_ROOT; };
+		E38FAF598CD224366C7188F5 /* HDRPipelineEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "HDRPipelineEngine.swift"; path = "EstateLensPro/Services/HDR/HDRPipelineEngine.swift"; sourceTree = SOURCE_ROOT; };
+		9172D7E5D114687337335515 /* WindowPullEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "WindowPullEngine.swift"; path = "EstateLensPro/Services/HDR/WindowPullEngine.swift"; sourceTree = SOURCE_ROOT; };
+		41A406DCC60EE85398FA750A /* ColorConsistencyEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ColorConsistencyEngine.swift"; path = "EstateLensPro/Services/ImageProcessing/ColorConsistencyEngine.swift"; sourceTree = SOURCE_ROOT; };
+		659ADD1374D4CF57057F2733 /* ImageProcessingPipeline.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ImageProcessingPipeline.swift"; path = "EstateLensPro/Services/ImageProcessing/ImageProcessingPipeline.swift"; sourceTree = SOURCE_ROOT; };
+		79A8268EB114EEC49F614842 /* SystemServices.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SystemServices.swift"; path = "EstateLensPro/Services/System/SystemServices.swift"; sourceTree = SOURCE_ROOT; };
+		3171A03F41985BCB307D30B0 /* AIToolsWorkspaceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AIToolsWorkspaceView.swift"; path = "EstateLensPro/Views/AITools/AIToolsWorkspaceView.swift"; sourceTree = SOURCE_ROOT; };
+		16FF32A0B908ACF93DDF6FFD /* BatchAndExportViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "BatchAndExportViews.swift"; path = "EstateLensPro/Views/BatchExport/BatchAndExportViews.swift"; sourceTree = SOURCE_ROOT; };
+		FA0FE472F478871E95B7774A /* CameraOverlays.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "CameraOverlays.swift"; path = "EstateLensPro/Views/Camera/CameraOverlays.swift"; sourceTree = SOURCE_ROOT; };
+		3DBB390B41CAC165DFC50875 /* CameraPreviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "CameraPreviewView.swift"; path = "EstateLensPro/Views/Camera/CameraPreviewView.swift"; sourceTree = SOURCE_ROOT; };
+		58AD760900C00BBF4F92B24F /* CameraWorkspaceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "CameraWorkspaceView.swift"; path = "EstateLensPro/Views/Camera/CameraWorkspaceView.swift"; sourceTree = SOURCE_ROOT; };
+		477A341E69C0BE2458EAC303 /* EditingStudioView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "EditingStudioView.swift"; path = "EstateLensPro/Views/Editing/EditingStudioView.swift"; sourceTree = SOURCE_ROOT; };
+		A1FA1BE98ABC306445283752 /* PropertiesDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "PropertiesDashboardView.swift"; path = "EstateLensPro/Views/Properties/PropertiesDashboardView.swift"; sourceTree = SOURCE_ROOT; };
+		B514659BDE190D5E8A55FD62 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SettingsView.swift"; path = "EstateLensPro/Views/Settings/SettingsView.swift"; sourceTree = SOURCE_ROOT; };
+		C0DC1FA3C3F8117C776C4849 /* RealEstateShaders.metal */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.metal; name = "RealEstateShaders.metal"; path = "EstateLensPro/Shaders/RealEstateShaders.metal"; sourceTree = SOURCE_ROOT; };
+		E8DA6A60020738488F1BB0D7 /* EstateLensProTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "EstateLensProTests.swift"; path = "EstateLensProTests/EstateLensProTests.swift"; sourceTree = SOURCE_ROOT; };
+		3FA632ECEC21049B8A06D1B5 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = "Assets.xcassets"; path = "EstateLensPro/Resources/Assets.xcassets"; sourceTree = SOURCE_ROOT; };
+		F9A879D0859AC59A480B3D8B /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; name = "PrivacyInfo.xcprivacy"; path = "EstateLensPro/Resources/PrivacyInfo.xcprivacy"; sourceTree = SOURCE_ROOT; };
+		B8EF3B431C92C29F1A277E47 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = "Info.plist"; path = "EstateLensPro/Resources/Info.plist"; sourceTree = SOURCE_ROOT; };
+		4E11FE805434797C75E4B881 /* EstateLensPro.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; name = "EstateLensPro.entitlements"; path = "EstateLensPro/Resources/EstateLensPro.entitlements"; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		EBF7C444AA34B16A00FA800C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B2A733CB9EF4FB622A51E477 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1366FA712D4946EE2DB8B1F5 /* Root */ = {
+			isa = PBXGroup;
+			children = (
+				755EFDF5C3A237991E3D0364 /* EstateLensPro */,
+				3BDA2A0D0D97FCBE85A76F21 /* EstateLensProTests */,
+				89EC22E1E7FDC4417283829B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		755EFDF5C3A237991E3D0364 /* EstateLensPro */ = {
+			isa = PBXGroup;
+			children = (
+				57EE7D67082F5A8AE1C4F6C2 /* App */,
+				80D934C6C2ED69F73E20B4AA /* DesignSystem */,
+				53316ECE49ADD65EA0D8D4AE /* Models */,
+				03E6A8E506178310AA1DA6D0 /* Services */,
+				A8E5ED4D7196072EBDB5EE2E /* Views */,
+				97E925E423480AB43722A225 /* Shaders */,
+				D508AC9E4E042189B18FCB58 /* Resources */,
+			);
+			name = "EstateLensPro";
+			sourceTree = "<group>";
+		};
+		57EE7D67082F5A8AE1C4F6C2 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				F004E78AF883087095832258 /* AppState.swift */,
+				840692B9C02485EFC01A7BDD /* EstateLensProApp.swift */,
+				5594AACE1FFB7CA3E07ED4AD /* RootTabView.swift */,
+			);
+			name = "App";
+			sourceTree = "<group>";
+		};
+		80D934C6C2ED69F73E20B4AA /* DesignSystem */ = {
+			isa = PBXGroup;
+			children = (
+				8D0A1DC263AE37C64F911FF0 /* Theme.swift */,
+			);
+			name = "DesignSystem";
+			sourceTree = "<group>";
+		};
+		53316ECE49ADD65EA0D8D4AE /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				FDA440AC1091F8FFC686DF5A /* CameraModels.swift */,
+				48AC42C702DB399A8A3F4041 /* EditModels.swift */,
+				A9948EB495F6158F660B58D9 /* ExportModels.swift */,
+				8FE19C47BA2A5B7242A1381A /* PropertyModels.swift */,
+				B58AAB2826CA10E28D2090F9 /* SettingsModels.swift */,
+			);
+			name = "Models";
+			sourceTree = "<group>";
+		};
+		D508AC9E4E042189B18FCB58 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				3FA632ECEC21049B8A06D1B5 /* Assets.xcassets */,
+				F9A879D0859AC59A480B3D8B /* PrivacyInfo.xcprivacy */,
+				B8EF3B431C92C29F1A277E47 /* Info.plist */,
+				4E11FE805434797C75E4B881 /* EstateLensPro.entitlements */,
+			);
+			name = "Resources";
+			sourceTree = "<group>";
+		};
+		03E6A8E506178310AA1DA6D0 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				3C70998BD316776FD638B9AA /* AI */,
+				D2490C30468A81ED6A1866E4 /* Batch */,
+				516652DB77CE6A188F82FBA8 /* Camera */,
+				BEB0FD3411AA60C398573655 /* Export */,
+				C55710BB776A03CF7320638C /* Geometry */,
+				CDFEE1D6E3A1E47A514428DA /* HDR */,
+				4902A3379CE232CC750B6735 /* ImageProcessing */,
+				DFBF579E3AA994BF18E65411 /* System */,
+			);
+			name = "Services";
+			sourceTree = "<group>";
+		};
+		3C70998BD316776FD638B9AA /* AI */ = {
+			isa = PBXGroup;
+			children = (
+				7503A49F5C873F2BF37DD34E /* AdvancedAIToolsService.swift */,
+				957995CA23CD3769B6592B0A /* AIEnhancementEngine.swift */,
+				4B4D2CDF8AADDACC5AD256D3 /* AIPhotographyAssistant.swift */,
+			);
+			name = "AI";
+			sourceTree = "<group>";
+		};
+		D2490C30468A81ED6A1866E4 /* Batch */ = {
+			isa = PBXGroup;
+			children = (
+				24EC8C51E41289A93C51A22B /* BatchProcessingManager.swift */,
+			);
+			name = "Batch";
+			sourceTree = "<group>";
+		};
+		516652DB77CE6A188F82FBA8 /* Camera */ = {
+			isa = PBXGroup;
+			children = (
+				5C8888B11BED26C3C82240A7 /* CameraSessionManager.swift */,
+				9218A9EBBAFC2A04ABC124FE /* HardwareDiscoveryService.swift */,
+				C1424FA45F62D113BB9E48E7 /* LiveMetalOverlayRenderer.swift */,
+				3666652BB5DCA82A2AA146CB /* MotionAlignmentService.swift */,
+			);
+			name = "Camera";
+			sourceTree = "<group>";
+		};
+		BEB0FD3411AA60C398573655 /* Export */ = {
+			isa = PBXGroup;
+			children = (
+				FC6286F90489D2A25F55712F /* ExportManager.swift */,
+			);
+			name = "Export";
+			sourceTree = "<group>";
+		};
+		C55710BB776A03CF7320638C /* Geometry */ = {
+			isa = PBXGroup;
+			children = (
+				73E8DFD42DC2D06205B549D7 /* PerspectiveCorrectionEngine.swift */,
+			);
+			name = "Geometry";
+			sourceTree = "<group>";
+		};
+		CDFEE1D6E3A1E47A514428DA /* HDR */ = {
+			isa = PBXGroup;
+			children = (
+				E38FAF598CD224366C7188F5 /* HDRPipelineEngine.swift */,
+				9172D7E5D114687337335515 /* WindowPullEngine.swift */,
+			);
+			name = "HDR";
+			sourceTree = "<group>";
+		};
+		4902A3379CE232CC750B6735 /* ImageProcessing */ = {
+			isa = PBXGroup;
+			children = (
+				41A406DCC60EE85398FA750A /* ColorConsistencyEngine.swift */,
+				659ADD1374D4CF57057F2733 /* ImageProcessingPipeline.swift */,
+			);
+			name = "ImageProcessing";
+			sourceTree = "<group>";
+		};
+		DFBF579E3AA994BF18E65411 /* System */ = {
+			isa = PBXGroup;
+			children = (
+				79A8268EB114EEC49F614842 /* SystemServices.swift */,
+			);
+			name = "System";
+			sourceTree = "<group>";
+		};
+		97E925E423480AB43722A225 /* Shaders */ = {
+			isa = PBXGroup;
+			children = (
+				C0DC1FA3C3F8117C776C4849 /* RealEstateShaders.metal */,
+			);
+			name = "Shaders";
+			sourceTree = "<group>";
+		};
+		A8E5ED4D7196072EBDB5EE2E /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				5074D36F5448476892DCD823 /* AITools */,
+				02D94113DFE4F0B68C3100F8 /* BatchExport */,
+				36C97FAF4BD57EB1B2E21BDA /* Camera */,
+				004775EDD44767F22AAEA53C /* Editing */,
+				2A7CABF9F7BC9E270FC061EE /* Properties */,
+				FA1790B7A2268CED92A02BD6 /* Settings */,
+			);
+			name = "Views";
+			sourceTree = "<group>";
+		};
+		5074D36F5448476892DCD823 /* AITools */ = {
+			isa = PBXGroup;
+			children = (
+				3171A03F41985BCB307D30B0 /* AIToolsWorkspaceView.swift */,
+			);
+			name = "AITools";
+			sourceTree = "<group>";
+		};
+		02D94113DFE4F0B68C3100F8 /* BatchExport */ = {
+			isa = PBXGroup;
+			children = (
+				16FF32A0B908ACF93DDF6FFD /* BatchAndExportViews.swift */,
+			);
+			name = "BatchExport";
+			sourceTree = "<group>";
+		};
+		36C97FAF4BD57EB1B2E21BDA /* Camera */ = {
+			isa = PBXGroup;
+			children = (
+				FA0FE472F478871E95B7774A /* CameraOverlays.swift */,
+				3DBB390B41CAC165DFC50875 /* CameraPreviewView.swift */,
+				58AD760900C00BBF4F92B24F /* CameraWorkspaceView.swift */,
+			);
+			name = "Camera";
+			sourceTree = "<group>";
+		};
+		004775EDD44767F22AAEA53C /* Editing */ = {
+			isa = PBXGroup;
+			children = (
+				477A341E69C0BE2458EAC303 /* EditingStudioView.swift */,
+			);
+			name = "Editing";
+			sourceTree = "<group>";
+		};
+		2A7CABF9F7BC9E270FC061EE /* Properties */ = {
+			isa = PBXGroup;
+			children = (
+				A1FA1BE98ABC306445283752 /* PropertiesDashboardView.swift */,
+			);
+			name = "Properties";
+			sourceTree = "<group>";
+		};
+		FA1790B7A2268CED92A02BD6 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				B514659BDE190D5E8A55FD62 /* SettingsView.swift */,
+			);
+			name = "Settings";
+			sourceTree = "<group>";
+		};
+		3BDA2A0D0D97FCBE85A76F21 /* EstateLensProTests */ = {
+			isa = PBXGroup;
+			children = (
+				E8DA6A60020738488F1BB0D7 /* EstateLensProTests.swift */,
+			);
+			name = "EstateLensProTests";
+			sourceTree = "<group>";
+		};
+		89EC22E1E7FDC4417283829B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				89FC9B7B4B9164066BEBFF79 /* EstateLensPro.app */,
+				A3D632423BE9651CE244A8A5 /* EstateLensProTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2FB2A03EAA88FB09D58022C5 /* EstateLensPro */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BFB7885D76359168797C52CE /* Build configuration list for PBXNativeTarget "EstateLensPro" */;
+			buildPhases = (
+				E59D8460B0F054A61ACB340C /* Sources */,
+				EBF7C444AA34B16A00FA800C /* Frameworks */,
+				EF49C7E8B8C49E1C311AA962 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = EstateLensPro;
+			productName = EstateLensPro;
+			productReference = 89FC9B7B4B9164066BEBFF79 /* EstateLensPro.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F8BCCB8EBB5AC68A476CA123 /* EstateLensProTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DDBF44DD7E48939BB4DF4603 /* Build configuration list for PBXNativeTarget "EstateLensProTests" */;
+			buildPhases = (
+				A651E243731B7D88C7383F4E /* Sources */,
+				B2A733CB9EF4FB622A51E477 /* Frameworks */,
+				5E73619C22846C3C01343FED /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8AB26F55381C798267D9B9C9 /* PBXTargetDependency */,
+			);
+			name = EstateLensProTests;
+			productName = EstateLensProTests;
+			productReference = A3D632423BE9651CE244A8A5 /* EstateLensProTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		2DE11F20385E6D0184E813E5 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					F8BCCB8EBB5AC68A476CA123 = {
+						TestTargetID = 2FB2A03EAA88FB09D58022C5;
+					};
+				};
+			};
+			buildConfigurationList = 3DFDAAE330E960312541C934 /* Build configuration list for PBXProject "EstateLensPro" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 1366FA712D4946EE2DB8B1F5;
+			productRefGroup = 89EC22E1E7FDC4417283829B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2FB2A03EAA88FB09D58022C5 /* EstateLensPro */,
+				F8BCCB8EBB5AC68A476CA123 /* EstateLensProTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		EF49C7E8B8C49E1C311AA962 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AFD7F2A035601AA654C2E936 /* Assets.xcassets in Resources */,
+				1B1D0FD7A401A8663AD2DABD /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5E73619C22846C3C01343FED /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E59D8460B0F054A61ACB340C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DBF16465164298129E93FB73 /* AppState.swift in Sources */,
+				EE5DC0E748BAFABE1BBEED47 /* EstateLensProApp.swift in Sources */,
+				D7A2CC2134146BBF905CD8FA /* RootTabView.swift in Sources */,
+				DAF9B26758214851AB7B4AE3 /* Theme.swift in Sources */,
+				6237AF1894DD895110E31851 /* CameraModels.swift in Sources */,
+				5C7CFD9DA228CB3034CE8A2E /* EditModels.swift in Sources */,
+				7F7962407A327A6E22607704 /* ExportModels.swift in Sources */,
+				7DBEC815C50A1D3272794977 /* PropertyModels.swift in Sources */,
+				558F53EB1CAFA530D95D3118 /* SettingsModels.swift in Sources */,
+				41BD30F89C4685AEA21EC6FE /* AdvancedAIToolsService.swift in Sources */,
+				F1B5283C51E399F9C3C394E7 /* AIEnhancementEngine.swift in Sources */,
+				52E39DDE59F2624C81E01D3F /* AIPhotographyAssistant.swift in Sources */,
+				00C89AAF6D69E7C80E28CE30 /* BatchProcessingManager.swift in Sources */,
+				7DC8526B94B6941C9B0F2AA8 /* CameraSessionManager.swift in Sources */,
+				30834E853ECB4EDC25E3B535 /* HardwareDiscoveryService.swift in Sources */,
+				B882B046203A7495ADC24C50 /* LiveMetalOverlayRenderer.swift in Sources */,
+				84DD63AA56B1C5C60BC1CA3B /* MotionAlignmentService.swift in Sources */,
+				3CBAD2708CBB918545604E13 /* ExportManager.swift in Sources */,
+				D788637B4E77051B336F03F6 /* PerspectiveCorrectionEngine.swift in Sources */,
+				9CCE22431227C2C3305B8938 /* HDRPipelineEngine.swift in Sources */,
+				AFA5E1121075DEB1C9F155E7 /* WindowPullEngine.swift in Sources */,
+				FF52282B4805125E6E5DBEC8 /* ColorConsistencyEngine.swift in Sources */,
+				A12C7DD3AE0DEFD73BAB2036 /* ImageProcessingPipeline.swift in Sources */,
+				EB7CB5AC3BF95F922351BA3F /* SystemServices.swift in Sources */,
+				563E742DBF0331B802B2F2F4 /* AIToolsWorkspaceView.swift in Sources */,
+				77893B666E079297FBCB063E /* BatchAndExportViews.swift in Sources */,
+				9AFE8D464E91037511707207 /* CameraOverlays.swift in Sources */,
+				BB33FCD2F3A71BD56097192E /* CameraPreviewView.swift in Sources */,
+				C78712BA069381F167697B4C /* CameraWorkspaceView.swift in Sources */,
+				9F5F8BEFD76B6E6107410EE7 /* EditingStudioView.swift in Sources */,
+				E420DE93F52D229833753D7D /* PropertiesDashboardView.swift in Sources */,
+				E3A479D5FBE04FC1A91F215C /* SettingsView.swift in Sources */,
+				620D7A2C71B6591E5D4FAB84 /* RealEstateShaders.metal in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A651E243731B7D88C7383F4E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1AEE8EA391073735E5F40163 /* EstateLensProTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		8AB26F55381C798267D9B9C9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2FB2A03EAA88FB09D58022C5 /* EstateLensPro */;
+			targetProxy = 42F458761B17838832B08A39 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		502E81ADE5871601FEAE4D22 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		F1DAD51E99BF6D74D3E0F15F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.9;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		8734DE918AEF0D5A80098DAD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "EstateLensPro/Resources/EstateLensPro.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "EstateLensPro/Resources/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+				PRODUCT_BUNDLE_IDENTIFIER = com.estatelenspro.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1";
+			};
+			name = Debug;
+		};
+		E3FC4ED90378D67A20875812 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "EstateLensPro/Resources/EstateLensPro.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "EstateLensPro/Resources/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+				PRODUCT_BUNDLE_IDENTIFIER = com.estatelenspro.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1";
+			};
+			name = Release;
+		};
+		BF2AD9653A532BB3B5FF5604 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@loader_path/Frameworks");
+				PRODUCT_BUNDLE_IDENTIFIER = com.estatelenspro.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/EstateLensPro.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/EstateLensPro";
+			};
+			name = Debug;
+		};
+		98452525B17048821D3F95E4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@loader_path/Frameworks");
+				PRODUCT_BUNDLE_IDENTIFIER = com.estatelenspro.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/EstateLensPro.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/EstateLensPro";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3DFDAAE330E960312541C934 /* Build configuration list for PBXProject "EstateLensPro" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				502E81ADE5871601FEAE4D22 /* Debug */,
+				F1DAD51E99BF6D74D3E0F15F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BFB7885D76359168797C52CE /* Build configuration list for PBXNativeTarget "EstateLensPro" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8734DE918AEF0D5A80098DAD /* Debug */,
+				E3FC4ED90378D67A20875812 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DDBF44DD7E48939BB4DF4603 /* Build configuration list for PBXNativeTarget "EstateLensProTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BF2AD9653A532BB3B5FF5604 /* Debug */,
+				98452525B17048821D3F95E4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 2DE11F20385E6D0184E813E5 /* Project object */;
+}
